@@ -1,7 +1,7 @@
 {
   "name": "react-native-vibration-plus",
   "title": "React Native Vibration",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "React Native vibration feedback",
   "main": "index.ts",
   "files": [
